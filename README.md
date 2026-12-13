@@ -18,7 +18,7 @@
 - 🎓 3rd-year **BS Information Technology** student at **Cavite State University – Naic (CvSU)**
 - 💻 **Aspiring Full-Stack Developer** with hands-on training in **Computer Systems Servicing**
 - 🔭 Currently building **KALINGA**, a Parent-Counselor Conference Management & Student Guidance Intervention System with offline document digitization for San Roque Elementary School
-- 🌱 Deepening my craft in **Laravel**, **React**, **Inertia.js**, and clean UI/UX architecture
+- 🌱 Deepening my craft in **Laravel**, **React**, **Inertia.js**, and clean UI/UX and Backend architecture
 - ⚡ Focused on building practical, clutter-free web apps tailored for real-world users
 
 ---
@@ -51,7 +51,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 **Tools & Workflow**  
