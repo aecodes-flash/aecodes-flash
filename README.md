@@ -29,7 +29,6 @@
 | :--- | :--- | :--- |
 | **[AeCodes Portfolio](https://aejoshchrinze.netlify.app/)** | Personal web developer portfolio featuring custom keyframe animations, responsive layouts, and light/dark theme switching. | `HTML5` `CSS3` `JavaScript` |
 | **KALINGA** | Parent-Counselor Conference Management & Student Guidance Intervention System with dual-channel notifications and offline OCR document digitization. | `Laravel` `PHP` `React` `Inertia.js` `MySQL` |
-| **SNEDConnect** | Special Needs Education (SNED) learner profiling and barangay-level mapping system designed for accessible school administration. | `System Analysis & Design` `Web Stack` |
 | **Medjo Fast Food (`PROJECT RAESYN`)** | Full-stack food ordering web application with cart state management, user authentication, checkout flow, and admin store controls. | `React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` |
 
 ---
