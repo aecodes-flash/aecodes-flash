@@ -17,7 +17,7 @@
 
 - 🎓 3rd-year **BS Information Technology** student at **Cavite State University – Naic (CvSU)**
 - 💻 **Aspiring Full-Stack Developer** with hands-on training in **Computer Systems Servicing**
-- 🔭 Currently building **KALINGA**, a Parent-Counselor Conference Management & Student Guidance Intervention System with document digitization for San Roque Elementary School
+- 🔭 Currently building **KALINGA**, An Integrated Parent-Counselor Conference Management and Student Guidance Intervention System with Dual-Channel Notification and Document Digitization
 - 🌱 Deepening my craft in **Laravel**, **React**, **Inertia.js**, and clean UI/UX and Backend architecture
 - ⚡ Focused on building practical, clutter-free web apps tailored for real-world users
 
